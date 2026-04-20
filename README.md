@@ -1,3 +1,7 @@
+## 📝 Blog
+
+I write about .NET, MAUI, and open source development on my blog at [allanritchie.com](https://allanritchie.com). Subscribe via [RSS](https://allanritchie.com/rss.xml).
+
 ## 💼 Professional Services Available
 
 I offer comprehensive software development consulting services, including:
@@ -9,36 +13,43 @@ I offer comprehensive software development consulting services, including:
 
 With extensive experience spanning from classic ASP to modern .NET, I have delivered solutions for large enterprises and startups alike. Visit [Shiny Software](https://shinysoft.biz) to learn more about my company, or contact me at [allan.ritchie@gmail.com](mailto:allan.ritchie@gmail.com)
 
-## 🚀 My Open Source
+## 🚀 Open Source Projects
 
-* Shiny Organization
-    * [Website](https://shinylib.net) - Documentation for all my open source
-* Shiny Mobile
-    * A comprehensive suite of libraries for .NET MAUI extending beyond the standard `Essentials`
-    * [Forums](https://github.com/shinyorg/shiny/discussions)
-    * [Documentation](https://shinylib.net)
-    * [Source Code](https://github.com/shinyorg/shiny)
-    * Key Features
-        * BluetoothLE Client & Host
-        * Background Periodic Jobs
-        * Background GPS & Geofencing
-        * Background HTTP Uploads & Downloads 
-        * Local Notifications
-        * Microsoft Extensions Configuration Provider for Android & iOS
-        * Push Notifications - Unified implementation supporting native, Firebase, and Azure providers
-* Shiny Mediator
-    * A mediator pattern implementation designed for applications and infrastructure
-    * [GitHub](https://github.com/shinyorg/mediator)
-    * [Documentation](https://shinylib.net/client/mediator/)
-    * [End to End Sample](https://github.com/shinyorg/mediatorsamples/)
-* App Extensions
-    * [Shell Extensions](https://shinylib.net/maui) - Provides the same lifecycle events for your viewmodels while adding a navigation services & a source generator to hook up your viewmodels to your views
-    * [Localization Generator](https://shinylib.net/extensions/localizegen/) - A source generator to create strongly typed localization resources for Microsoft.Extensions.Localization
-    * [Reflector](https://shinylib.net/extensions/reflector/) - A source generator to use reflection WITHOUT reflection
-    * [Dependency Injection Extensions](https://shinylib.net/extensions/di/) - Extensions for Microsoft.Extensions.DependencyInjection
-* Legacy Projects
-    * [ACR User Dialogs](https://github.com/aritchie/userdialogs) - An early plugin developed for Xamarin with continued widespread adoption across the ecosystem.
-    
+| Project | Description | Links |
+|---------|-------------|-------|
+| **Shiny Mobile** | Cross-platform framework for Bluetooth, GPS, notifications, and other device services | [Website](https://shinylib.net) · [GitHub](https://github.com/shinyorg/shiny) · [Forums](https://github.com/shinyorg/shiny/discussions) |
+| **Shiny Mediator** | Mediator pattern for .NET with middleware pipeline and source-generated contracts | [GitHub](https://github.com/shinyorg/mediator) · [Docs](https://shinylib.net/client/mediator/) |
+| **DocumentDB** | Multi-database document store supporting SQLite and LiteDB with LINQ querying | [GitHub](https://github.com/shinyorg/documentdb) |
+| **Shiny Controls** | UI control library for .NET MAUI and Blazor including tables, calendars, sheets | [GitHub](https://github.com/shinyorg/controls) |
+| **MAUI Shell Extensions** | Navigation simplification with source-generated routes and typed parameters | [GitHub](https://github.com/shinyorg/mauishell) |
+| **App Extensions** | Attribute-driven service registration and persistent key/value stores | [GitHub](https://github.com/shinyorg/extensions) |
+| **Reflector** | AOT-compliant property access and JSON serialization via source generators | [GitHub](https://github.com/shinyorg/reflector) |
+| **App Templates** | CLI and Visual Studio templates for Shiny-powered applications | [GitHub](https://github.com/shinyorg/templates) |
+| **Localization Generator** | Strongly typed wrappers around IStringLocalizer from .resx files | [GitHub](https://github.com/shinyorg/localizegen) |
+| **MAUI Platforms** | Community backends for Apple TV and macOS support | [GitHub](https://github.com/shinyorg/mauiplatforms) |
+| **OBD** | Vehicle diagnostics library for OBD-II adapters with Bluetooth LE transport | [GitHub](https://github.com/shinyorg/obd) |
+| **Music** | Unified API for device music library access on Android and iOS | [GitHub](https://github.com/shinyorg/music) |
+| **Contact Store** | Cross-platform device contact management with LINQ querying | [GitHub](https://github.com/shinyorg/contactstore) |
+| **MSBuild Permissions** | Auto-generates Android manifest and iOS plist entries from csproj | [GitHub](https://github.com/shinyorg/msbuildpermissions) |
+| **Shiny Aspire** | .NET Aspire integrations for Orleans and Gluetun VPN | [GitHub](https://github.com/shinyorg/aspire) |
+| **GeoSpatial DB** | Geofencing library using SQLite R*Tree indexing | [GitHub](https://github.com/shinyorg/geospatialdb) |
+
+**NuGet Profiles:** [aritchie](https://nuget.org/profiles/aritchie) · [ShinyLib](https://nuget.org/profiles/ShinyLib)
+
+## 🎮 Sample Apps
+
+| App | Description | Links |
+|-----|-------------|-------|
+| **Canadas Wonderland Ride Times** | Live wait times showcasing Shiny Mediator and background jobs | [GitHub](https://github.com/shinyorg/wonderland) |
+| **Heads Up Clone** | Party game with accelerometer gestures in .NET MAUI | [GitHub](https://github.com/gonedotnet/headsup) |
+| **Bluetooth Digital Scoreboard** | BLE client/peripheral demonstration | [GitHub](https://github.com/aritchie/digitalscoreboard) |
+| **Mediator Sample** | Request/response handlers and event publishing example | [GitHub](https://github.com/shinyorg/mediatorsample) |
+| **Where Are You** | Background GPS tracking with Orleans backend | [GitHub](https://github.com/GoneDotNet/whereareyou) |
+| **Beat The Bank** | Voice-powered trivia game with speech services | [GitHub](https://github.com/aritchie/beatthebank) |
+| **KML Recorder** | GPS tracking app with CarPlay and Android Auto support | [GitHub](https://github.com/shinyorg/kmlrecorder) |
+| **TUNE Games** | Music guessing game from personal library | [GitHub](https://github.com/aritchie/tunegames) |
+| **Plex Suggest** | Recommendation engine for Plex libraries (MAUI app and CLI) | [GitHub](https://github.com/aritchie/plexsuggest) |
+
 ## 🔗 Links
 
 [![MVP Profile](https://img.shields.io/badge/MVP-Developer%20Technologies-blue?style=flat&logo=microsoft)](https://mvp.microsoft.com/en-us/PublicProfile/5002565) 
