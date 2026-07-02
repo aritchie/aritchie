@@ -19,7 +19,8 @@ With extensive experience spanning from classic ASP to modern .NET, I have deliv
 |---------|-------------|-------|
 | **Shiny Mobile** | Cross-platform framework for Bluetooth, GPS, notifications, and other device services | [Website](https://shinylib.net) · [GitHub](https://github.com/shinyorg/shiny) · [Forums](https://github.com/shinyorg/shiny/discussions) |
 | **Shiny Mediator** | Mediator pattern for .NET with middleware pipeline and source-generated contracts | [GitHub](https://github.com/shinyorg/mediator) · [Docs](https://shinylib.net/client/mediator/) |
-| **DocumentDB** | Multi-database document store supporting SQLite and LiteDB with LINQ querying | [GitHub](https://github.com/shinyorg/documentdb) |
+| **AI Conversation** | All-in-one AI conversation service for .NET with push-to-talk voice, wake word activation, and persistent chat history | [GitHub](https://github.com/shinyorg/speech) |
+| **DocumentDB** | Multi-database document store spanning SQLite, PostgreSQL, MongoDB, CosmosDB, SQL Server, and more with a LINQ query builder | [GitHub](https://github.com/shinyorg/documentdb) |
 | **Shiny Controls** | UI control library for .NET MAUI and Blazor including tables, calendars, sheets | [GitHub](https://github.com/shinyorg/controls) |
 | **MAUI Shell Extensions** | Navigation simplification with source-generated routes and typed parameters | [GitHub](https://github.com/shinyorg/mauishell) |
 | **App Extensions** | Attribute-driven service registration and persistent key/value stores | [GitHub](https://github.com/shinyorg/extensions) |
@@ -33,6 +34,8 @@ With extensive experience spanning from classic ASP to modern .NET, I have deliv
 | **MSBuild Permissions** | Auto-generates Android manifest and iOS plist entries from csproj | [GitHub](https://github.com/shinyorg/msbuildpermissions) |
 | **Shiny Aspire** | .NET Aspire integrations for Orleans and Gluetun VPN | [GitHub](https://github.com/shinyorg/aspire) |
 | **GeoSpatial DB** | Geofencing library using SQLite R*Tree indexing | [GitHub](https://github.com/shinyorg/geospatialdb) |
+| **Health** | Apple HealthKit and Android Health Connect integration for .NET MAUI with a unified cross-platform API | [GitHub](https://github.com/shinyorg/health) |
+| **Speech** | Cross-platform speech-to-text, text-to-speech, and audio capture with pluggable cloud providers | [GitHub](https://github.com/shinyorg/speech) |
 
 **NuGet Profiles:** [aritchie](https://nuget.org/profiles/aritchie) · [ShinyLib](https://nuget.org/profiles/ShinyLib)
 
@@ -49,6 +52,7 @@ With extensive experience spanning from classic ASP to modern .NET, I have deliv
 | **KML Recorder** | GPS tracking app with CarPlay and Android Auto support | [GitHub](https://github.com/shinyorg/kmlrecorder) |
 | **TUNE Games** | Music guessing game from personal library | [GitHub](https://github.com/aritchie/tunegames) |
 | **Plex Suggest** | Recommendation engine for Plex libraries (MAUI app and CLI) | [GitHub](https://github.com/aritchie/plexsuggest) |
+| **GitHub Mon** | Cross-platform desktop dashboard for monitoring GitHub repos, built with .NET MAUI Blazor Hybrid and Shiny | [GitHub](https://github.com/aritchie/githubmon) |
 
 ## 🔗 Links
 
