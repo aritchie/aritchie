@@ -47,6 +47,7 @@ If your business runs on people, vehicles or hardware away from an office, we've
 | **Speech** | Cross-platform speech-to-text, text-to-speech, and audio capture with pluggable cloud providers | [GitHub](https://github.com/shinyorg/speech) |
 | **DocumentDB** | Multi-database document store spanning SQLite, PostgreSQL, MongoDB, CosmosDB, SQL Server, and more with a LINQ query builder and vector search | [GitHub](https://github.com/shinyorg/DocumentDb) |
 | **Shiny Controls** | UI control library for .NET MAUI and Blazor — tables, trees, overlays, chat, image editing, camera, barcodes, and more | [GitHub](https://github.com/shinyorg/controls) |
+| **SwiftDotNet** | SwiftUI for .NET everywhere — write declarative UI once in C# and render it as real native controls via SwiftUI, Jetpack Compose, GTK4, WinUI 3, and HTML/DOM, plus a self-drawing SkiaSharp backend | [GitHub](https://github.com/shinyorg/SwiftDotNet) |
 | **MAUI Shell Extensions** | Navigation simplification with source-generated routes, deep linking, and typed parameters | [GitHub](https://github.com/shinyorg/mauishell) |
 | **App Extensions** | Attribute-driven service registration, persistent key/value stores, hosting modules, and the AOT-safe Reflector source generator | [GitHub](https://github.com/shinyorg/extensions) |
 | **Push Extensions** | Server-side push dispatch for .NET — APNs, FCM, Web Push (VAPID) and WNS with targeting, topics, and dead-token pruning | [GitHub](https://github.com/shinyorg/pushextensions) |
@@ -82,9 +83,7 @@ If your business runs on people, vehicles or hardware away from an office, we've
 | **TUNE Games** | Music guessing game from personal library | [GitHub](https://github.com/aritchie/tunegames) |
 | **Plex Suggest** | Recommendation engine for Plex libraries (MAUI app and CLI) | [GitHub](https://github.com/aritchie/plexsuggest) |
 | **GitHub Mon** | Cross-platform desktop dashboard for monitoring GitHub repos, built with .NET MAUI Blazor Hybrid and Shiny | [GitHub](https://github.com/aritchie/githubmon) |
-| **Smart Traveller** | Travel companion app built on the Shiny stack | [GitHub](https://github.com/aritchie/smarttraveller) |
 | **MAUI UI 2026** | What a modern .NET MAUI UI looks like with Shiny Controls | [GitHub](https://github.com/aritchie/MauiUi2026) |
-| **Jonny On The Spot** | Three .NET MAUI apps built with Copilot in 45 minutes | [GitHub](https://github.com/GoneDotNet/JonnyOnTheSpot) |
 
 ## 🔗 Links
 
