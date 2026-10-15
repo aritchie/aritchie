@@ -56,26 +56,31 @@ If your business runs on people, vehicles or hardware away from an office, we've
 
 | Project | Description | Links |
 |---------|-------------|-------|
+| **App Functions** | Declare what your app can do once in C# — Siri gets App Intents on iOS, Gemini gets AppFunctions on Android, and your own LLM gets tools. | [Docs](https://shinylib.net/client/appfunctions/) · [GitHub](https://github.com/shinyorg/shiny) |
 | **MAUI Shell Extensions** | Prism-inspired navigation for .NET MAUI Shell — ViewModel-based routing, dialogs, and source generation that deletes the route boilerplate. | [Docs](https://shinylib.net/mauishell/) · [GitHub](https://github.com/shinyorg/mauishell) |
-| **App Extensions** | Source generators and utilities that cut boilerplate and keep your app reflection-free. | [Docs](https://shinylib.net/extensions/di/) · [GitHub](https://github.com/shinyorg/extensions) |
+| **App Extensions** | Source generators and utilities that cut boilerplate and keep your app reflection-free. | [Docs](https://shinylib.net/di/) · [GitHub](https://github.com/shinyorg/extensions) |
 | **Face Intelligence** | On-device face enrollment and recognition for .NET — ArcFace embeddings, vector search, and live MAUI camera controls. | [Docs](https://shinylib.net/faceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
 | **Voice Intelligence** | Speaker recognition on-device — ECAPA voiceprints, vector search, and a guided enrollment wizard. | [Docs](https://shinylib.net/voiceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
 | **Document Intelligence** | Native document scanning plus on-device extraction of receipts, invoices, licenses, passports and payment cards. | [Docs](https://shinylib.net/documentintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
 | **Push Extensions** | Server-side push dispatch for .NET — one provider-agnostic API over APNs, FCM, Web Push and WNS, verified under native AOT. | [Docs](https://shinylib.net/extensions-push/) · [GitHub](https://github.com/shinyorg/pushextensions) |
+| **ASP.NET Extensions** | Independent single-package add-ons for ASP.NET Core, registered the ASP.NET way and all trim and Native AOT clean. | [Docs](https://shinylib.net/aspnet/) · [GitHub](https://github.com/shinyorg/aspnet) |
 | **Firebase** | Firebase for .NET MAUI on first-party Shiny bindings — Cloud Messaging push and an offline-first Firestore document store. | [Docs](https://shinylib.net/client/push/firebase-ios/) · [GitHub](https://github.com/shinyorg/firebase) |
+| **Actors** | Orleans-style virtual actors without the ceremony — in one process anywhere .NET runs, including .NET MAUI and Blazor WebAssembly, and callable from other devices over HTTP. | [Docs](https://shinylib.net/actors/) · [GitHub](https://github.com/shinyorg/actors) |
+| **BluetoothLE Hubs** | SignalR-style hubs over Bluetooth LE — one device hosts a hub, nearby devices call its methods and receive pushes, with no network in sight. | [Docs](https://shinylib.net/blehubs/) · [GitHub](https://github.com/shinyorg/blehubs) |
+| **Universal Hubs** | BluetoothLE Hubs over Wi-Fi as well as Bluetooth LE — write the hub once, and clients connect over whichever link they can reach. | [Docs](https://shinylib.net/universalhubs/) · [GitHub](https://github.com/shinyorg/universalhubs) |
 | **Health** | Apple HealthKit and Android Health Connect behind one cross-platform .NET API. | [Docs](https://shinylib.net/health/) · [GitHub](https://github.com/shinyorg/health) |
 | **Music** | One .NET API for the device music library on iOS and Android — browse it, query it, play it, export it. | [Docs](https://shinylib.net/music/) · [GitHub](https://github.com/shinyorg/music) |
 | **OBD** | Vehicle diagnostics over OBD-II adapters, with a command-object pattern and pluggable transports. | [Docs](https://shinylib.net/obd/) · [GitHub](https://github.com/shinyorg/obd) |
 | **MAUI Platforms** | Community .NET MAUI backends for the platforms MAUI does not officially cover. | [GitHub](https://github.com/shinyorg/mauiplatforms) |
-| **Shiny Aspire** | Zero-friction .NET Aspire integrations that provision the infrastructure you would otherwise hand-roll. | [GitHub](https://github.com/shinyorg/aspire) |
+| **Shiny Aspire** | Zero-friction .NET Aspire integrations that provision the infrastructure you would otherwise hand-roll. | [Docs](https://shinylib.net/aspire/orleans/) · [GitHub](https://github.com/shinyorg/aspire) |
 
 ### Developer tooling
 
 | Project | Description | Links |
 |---------|-------------|-------|
 | **Shiny AI Skills** | One plugin for Claude Code and GitHub Copilot CLI that teaches your coding agent every Shiny library — loaded only when the task needs it. | [GitHub](https://github.com/shinyorg/skills) |
-| **Localization Generator** | Turns your .resx files into compile-time safe wrappers around IStringLocalizer. | [GitHub](https://github.com/shinyorg/localizegen) |
-| **MSBuild Permissions** | Declare .NET MAUI permissions once in your csproj — MSBuild writes the Android manifest and iOS Info.plist entries for you. | [GitHub](https://github.com/shinyorg/msbuildpermissions) |
+| **Localization Generator** | Turns your .resx files into compile-time safe wrappers around IStringLocalizer. | [Docs](https://shinylib.net/localizegen/) · [GitHub](https://github.com/shinyorg/localizegen) |
+| **MSBuild Permissions** | Declare .NET MAUI permissions once in your csproj — MSBuild writes the Android manifest and iOS Info.plist entries for you. | [Docs](https://shinylib.net/permissions/) · [GitHub](https://github.com/shinyorg/msbuildpermissions) |
 | **App Templates** | dotnet CLI and Visual Studio templates for scaffolding Shiny-powered mobile and server apps. | [GitHub](https://github.com/shinyorg/templates) |
 
 **Docs:** [shinylib.net](https://shinylib.net) · [Documentation repo](https://github.com/shinyorg/documentation)
