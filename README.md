@@ -131,15 +131,12 @@ I build .NET MAUI backends for the platforms Microsoft doesn't ship.
 | **GitHub Shine** | A MAUI Blazor Hybrid dashboard for your repos on GitHub, GitHub Enterprise and Gitea/Forgejo. Stars, issues, PRs and CI status in the system tray, plus bulk archive, clone and mirror. | [GitHub](https://github.com/aritchie/githubmon) |
 | **Canada's Wonderland** | A production-quality MAUI reference app: live ride wait times, Siri and Gemini integration, GPS parking, meal tracking and background notifications. | [GitHub](https://github.com/shinyorg/wonderland) |
 | **KML Recorder** | Record GPS tracks and export them as KML or GeoJSON, with CarPlay and Android Auto dashboards. | [Site](https://shinyorg.github.io/kmlrecorder/) · [GitHub](https://github.com/shinyorg/kmlrecorder) |
-| **AI Wings** | Companion sample for my MAUI UI July 2026 talk. A MAUI chat app on Microsoft.Extensions.AI and GitHub Copilot, using Shiny's device tool packs (contacts, GPS, health, music and more) as the model's hands. | [GitHub](https://github.com/aritchie/MauiUi2026) |
 | **Where Are You** | Background GPS tracking done right, with continuous position updates streamed to a .NET Orleans backend. | [GitHub](https://github.com/GoneDotNet/whereareyou) |
 | **Disney Droids** | Drive Droid Depot droids over Bluetooth LE from your phone, or chat with one on macOS while an AI drives, plays sounds and looks through your webcam. | [GitHub](https://github.com/GoneDotNet/disneybots) |
 | **Bluetooth Digital Scoreboard** | A BLE client and peripheral hosting sample that syncs scores between devices in real time. | [GitHub](https://github.com/aritchie/digitalscoreboard) |
-| **Plex Suggest** | A recommendation engine for Plex libraries that scores unwatched content against your history. MAUI app and CLI. | [GitHub](https://github.com/aritchie/plexsuggest) |
 | **Beat The Bank** | A voice-powered trivia game built on speech-to-text, text-to-speech and Shiny Mediator. | [GitHub](https://github.com/aritchie/beatthebank) |
 | **TUNE Games** | A music trivia game that reads your device library, has AI pick songs for a category, and challenges you to name the tune. | [GitHub](https://github.com/aritchie/tunegames) |
 | **Heads Up Clone** | The party game rebuilt in .NET MAUI, with accelerometer-driven gestures and category card decks. | [GitHub](https://github.com/gonedotnet/headsup) |
-| **Mediator Sample** | End-to-end Shiny Mediator sample: request/response handlers, event publishing and middleware pipelines. | [GitHub](https://github.com/shinyorg/mediatorsample) |
 
 ## 🔗 Links
 
