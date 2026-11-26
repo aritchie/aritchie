@@ -39,68 +39,107 @@ If your business runs on people, vehicles or hardware away from an office, we've
 
 ## 🚀 Open Source Projects
 
+<p align="center">
+  <a href="https://shinylib.net">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="shiny-platform-dark.png" />
+      <img src="shiny-platform-light.png" width="480" alt="Shiny Platform" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <b>The device, background and data layer .NET has been missing.</b><br />
+  <a href="https://shinylib.net">Docs</a> · <a href="https://shinylib.net/playground/">Playgrounds</a> · <a href="https://shinylib.net/foundation/appbuilder/">App Builder</a> · <a href="https://github.com/shinyorg">GitHub</a>
+</p>
+
+### ▶️ Try it in your browser
+
+No install and no simulator. These all run on WebAssembly:
+
+**[MAUI Web](https://shinyorg.github.io/mauiplatforms/)** ·
+**[Shiny Core](https://shinyorg.github.io/shiny/)** ·
+**[Shiny Controls](https://shinyorg.github.io/controls/)** ·
+**[Mediator](https://shinyorg.github.io/mediator/)** ·
+**[AI Conversation & Speech](https://shinyorg.github.io/speech/)** ·
+**[DocumentDb Admin](https://docdbmyadmin.acrhome.ca/)** ·
+**[Notcho](https://shinysoftware.github.io/Notcho/)**
+
+### 🧩 New platforms for .NET MAUI
+
+I build .NET MAUI backends for the platforms Microsoft doesn't ship.
+
+| Platform | What it is | Links |
+|----------|------------|-------|
+| **MAUI Web** | .NET MAUI running in the browser on WebAssembly, with no Blazor. Every control is a real DOM element (`<button>`, `<input>`, `<dialog>`, SVG and canvas), laid out by MAUI's own layout engine. | [▶ Playground](https://shinyorg.github.io/mauiplatforms/) · [GitHub](https://github.com/shinyorg/mauiplatforms) · [NuGet](https://www.nuget.org/packages/Platform.Maui.Web/) |
+| **macOS (AppKit)** | A native AppKit backend for MAUI (no Mac Catalyst). I built it, and it now lives in Microsoft's official [dotnet/maui-labs](https://github.com/dotnet/maui-labs) repo, where it powers apps like Commander, ShinyFileServe and Notcho below. | [maui-labs/platforms/MacOS](https://github.com/dotnet/maui-labs/tree/main/platforms/MacOS) · [Where it started](https://github.com/shinyorg/mauiplatforms/tree/main/archive/macos) |
+| **tvOS (Apple TV)** | .NET MAUI on Apple TV through UIKit: virtualized, remote-focusable CollectionView, Siri Remote input and an Essentials package. | [GitHub](https://github.com/shinyorg/mauiplatforms) · [NuGet](https://www.nuget.org/packages/Platform.Maui.TvOS/) |
+
 ### Frameworks
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| **Shiny Client** | Device services and background processing for .NET — one API across iOS, Android, tvOS, Mac Catalyst, macOS, Windows, Linux, and Blazor WebAssembly. | [Docs](https://shinylib.net) · [GitHub](https://github.com/shinyorg/shiny) |
-| **DocumentDB** | A database-agnostic document store for .NET — keep object graphs as schema-free JSON on whichever engine you already run, fully AOT and trim clean. | [Docs](https://shinylib.net/documentdb/) · [GitHub](https://github.com/shinyorg/documentdb) |
-| **Shiny Controls** | A native, MVVM-friendly control library for Blazor and every .NET MAUI platform — iOS, Android, macOS, Windows and Linux — the screens every app needs, without building them twice. | [Docs](https://shinylib.net/controls/) · [GitHub](https://github.com/shinyorg/controls) |
-| **Shiny Mediator** | The mediator pattern rebuilt for app developers — source-generated contracts and a middleware pipeline that spans MAUI, Blazor, and ASP.NET. | [Docs](https://shinylib.net/mediator/) · [GitHub](https://github.com/shinyorg/mediator) |
-| **HTTP Server** | HTTP/1.1, HTTP/2 and HTTP/3 that runs anywhere .NET runs — including inside a .NET MAUI app, where ASP.NET Core cannot. | [Docs](https://shinylib.net/httpserver/) · [GitHub](https://github.com/shinyorg/httpserver) |
-| **AppDeviceBridge** | Ship a web app — Blazor WebAssembly, React, Vue, anything static — inside a .NET MAUI app, served from the device, updated from your own server, and wired to native services. | [Docs](https://shinylib.net/appdevicebridge/) · [GitHub](https://github.com/shinyorg/appdevicebridge) |
-| **SwiftDotNet** | SwiftUI for .NET, everywhere — write declarative UI once in C# and render it as real native controls on six platforms. | [GitHub](https://github.com/shinyorg/SwiftDotNet) |
-| **Speech, Audio & AI Conversation** | The whole voice stack for .NET — microphone capture, speech-to-text, text-to-speech and a full AI conversation loop, on the native OS engines or any cloud provider you plug in. | [Docs](https://shinylib.net/speech/) · [GitHub](https://github.com/shinyorg/speech) |
+| **Shiny Client** | Device services and background processing for .NET, with one API across iOS, Android, tvOS, Mac Catalyst, macOS, Windows, Linux and Blazor WebAssembly. Covers BLE (central, peripheral and classic Bluetooth), GPS and geofencing, beacons, jobs, local and push notifications, Live Activities, HTTP transfers, data sync, Wi-Fi, network discovery, NFC, biometrics, wearables, gamepads, Game Center, printing, screen recording, in-app purchases, contacts, calendars, call directory and more. | [▶ Playground](https://shinyorg.github.io/shiny/) · [Docs](https://shinylib.net) · [GitHub](https://github.com/shinyorg/shiny) |
+| **DocumentDb** | A database-agnostic document store for .NET. Keep object graphs as schema-free JSON on whichever engine you already run (SQLite, PostgreSQL, SQL Server, Cosmos, Mongo, DynamoDB, Firestore, IndexedDB and more), with LINQ, spatial, vector and full-text queries. Fully AOT and trim clean, with an admin UI for every provider. | [▶ Admin playground](https://docdbmyadmin.acrhome.ca/) · [Docs](https://shinylib.net/documentdb/) · [GitHub](https://github.com/shinyorg/documentdb) |
+| **Shiny Controls** | 80+ native, MVVM-friendly controls for .NET MAUI (iOS, Android, macOS, Windows and Linux) and Blazor: TableView, DataGrid, ChatView, Scheduler, Kanban, FloatingPanel, CameraView, MediaElement, Office viewers, Markdown and Mermaid. The screens every app needs, without building them twice. | [▶ Playground](https://shinyorg.github.io/controls/) · [Docs](https://shinylib.net/controls/) · [GitHub](https://github.com/shinyorg/controls) |
+| **Shiny Mediator** | The mediator pattern rebuilt for app developers. Source-generated contracts and a middleware pipeline (caching, resiliency, offline, replay, HTTP contracts) that spans MAUI, Blazor and ASP.NET. | [▶ Playground](https://shinyorg.github.io/mediator/) · [Docs](https://shinylib.net/mediator/) · [GitHub](https://github.com/shinyorg/mediator) |
+| **Speech, Audio & AI Conversation** | The whole voice stack for .NET: microphone capture, speech-to-text, text-to-speech, wake word and a full AI conversation loop with sessions, memory and tools. Runs on the native OS engines or any cloud provider you plug in. | [▶ Playground](https://shinyorg.github.io/speech/) · [Docs](https://shinylib.net/speech/) · [AI Docs](https://shinylib.net/aiconversation/) · [GitHub](https://github.com/shinyorg/speech) |
+| **HTTP Server** | HTTP/1.1, HTTP/2 and HTTP/3 that runs anywhere .NET runs, including inside a .NET MAUI app where ASP.NET Core can't. WebSockets, SSE, gRPC, MCP, WebDAV, auth and tunnels included. | [Docs](https://shinylib.net/httpserver/) · [GitHub](https://github.com/shinyorg/httpserver) |
+| **AppDeviceBridge** | Ship a web app (Blazor WebAssembly, React, Vue, anything static) inside a .NET MAUI app. It's served from the device, updated over the air from your own server, and calls native services through typed C# and TypeScript clients. | [Docs](https://shinylib.net/appdevicebridge/) · [GitHub](https://github.com/shinyorg/appdevicebridge) |
+| **Actors** | Orleans-style virtual actors without the ceremony. They run in one process anywhere .NET runs, including .NET MAUI and Blazor WebAssembly, with persistent state, event sourcing, reminders and remoting over HTTP. | [Docs](https://shinylib.net/actors/) · [GitHub](https://github.com/shinyorg/actors) |
+| **SwiftDotNet** | SwiftUI for .NET. Write declarative UI once in C# and render it as real native UI: SwiftUI on Apple platforms, Jetpack Compose on Android, GTK4 on Linux, WinUI 3 and WPF on Windows, and HTML/DOM on the web. | [GitHub](https://github.com/shinyorg/SwiftDotNet) |
 
 ### Libraries & integrations
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| **App Functions** | Declare what your app can do once in C# — Siri gets App Intents on iOS, Gemini gets AppFunctions on Android, and your own LLM gets tools. | [Docs](https://shinylib.net/client/appfunctions/) · [GitHub](https://github.com/shinyorg/shiny) |
-| **MAUI Shell Extensions** | Prism-inspired navigation for .NET MAUI Shell — ViewModel-based routing, dialogs, and source generation that deletes the route boilerplate. | [Docs](https://shinylib.net/mauishell/) · [GitHub](https://github.com/shinyorg/mauishell) |
-| **App Extensions** | Source generators and utilities that cut boilerplate and keep your app reflection-free. | [Docs](https://shinylib.net/di/) · [GitHub](https://github.com/shinyorg/extensions) |
-| **Face Intelligence** | On-device face enrollment and recognition for .NET — ArcFace embeddings, vector search, and live MAUI camera controls. | [Docs](https://shinylib.net/faceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
-| **Voice Intelligence** | Speaker recognition on-device — ECAPA voiceprints, vector search, and a guided enrollment wizard. | [Docs](https://shinylib.net/voiceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
+| **Shiny Hubs** | SignalR-style hubs between nearby devices. Write a hub once and serve it over Bluetooth LE, Wi-Fi, MultipeerConnectivity and Nearby Connections at the same time, with no network required. Includes groups, streaming, file transfers and live media channels. | [BLE Docs](https://shinylib.net/blehubs/) · [Universal Docs](https://shinylib.net/universalhubs/) · [GitHub](https://github.com/shinyorg/hubs) |
+| **EF Core Extensions** | Feature packages that fill the gaps in EF Core 10: spatial, vector and full-text search on SQLite (including iOS and Android), a transactional outbox, temporal history, AI tools and an MCP server over a DbContext, and run-once seeding. | [Docs](https://shinylib.net/efcore/) · [GitHub](https://github.com/shinyorg/efcore) |
+| **App Functions** | Declare what your app can do once in C#. Siri gets App Intents on iOS, Gemini gets AppFunctions on Android, and your own LLM gets tools. | [Docs](https://shinylib.net/client/appfunctions/) · [GitHub](https://github.com/shinyorg/shiny) |
+| **MAUI Shell Extensions** | Prism-inspired navigation for .NET MAUI Shell: ViewModel-based routing, dialogs and source generation that removes the route boilerplate. | [Docs](https://shinylib.net/mauishell/) · [GitHub](https://github.com/shinyorg/mauishell) |
+| **App Extensions** | Source generators and utilities that cut boilerplate and keep your app reflection-free: attribute-driven DI, Reflector, AOT-safe serialization and persistent key/value stores. | [Docs](https://shinylib.net/di/) · [GitHub](https://github.com/shinyorg/extensions) |
+| **Face Intelligence** | On-device face enrollment and recognition for .NET, with ArcFace embeddings, vector search and live MAUI camera controls. | [Docs](https://shinylib.net/faceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
+| **Voice Intelligence** | On-device speaker recognition, with ECAPA voiceprints, vector search and a guided enrollment wizard. | [Docs](https://shinylib.net/voiceintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
 | **Document Intelligence** | Native document scanning plus on-device extraction of receipts, invoices, licenses, passports and payment cards. | [Docs](https://shinylib.net/documentintelligence/) · [GitHub](https://github.com/shinyorg/recogintelligence) |
-| **Push Extensions** | Server-side push dispatch for .NET — one provider-agnostic API over APNs, FCM, Web Push and WNS, verified under native AOT. | [Docs](https://shinylib.net/extensions-push/) · [GitHub](https://github.com/shinyorg/pushextensions) |
-| **ASP.NET Extensions** | Independent single-package add-ons for ASP.NET Core, registered the ASP.NET way and all trim and Native AOT clean. | [Docs](https://shinylib.net/aspnet/) · [GitHub](https://github.com/shinyorg/aspnet) |
-| **Firebase** | Firebase for .NET MAUI on first-party Shiny bindings — Cloud Messaging push and an offline-first Firestore document store. | [Docs](https://shinylib.net/client/push/firebase-ios/) · [GitHub](https://github.com/shinyorg/firebase) |
-| **Actors** | Orleans-style virtual actors without the ceremony — in one process anywhere .NET runs, including .NET MAUI and Blazor WebAssembly, and callable from other devices over HTTP. | [Docs](https://shinylib.net/actors/) · [GitHub](https://github.com/shinyorg/actors) |
-| **BluetoothLE Hubs** | SignalR-style hubs over Bluetooth LE — one device hosts a hub, nearby devices call its methods and receive pushes, with no network in sight. | [Docs](https://shinylib.net/blehubs/) · [GitHub](https://github.com/shinyorg/blehubs) |
-| **Universal Hubs** | BluetoothLE Hubs over Wi-Fi as well as Bluetooth LE — write the hub once, and clients connect over whichever link they can reach. | [Docs](https://shinylib.net/universalhubs/) · [GitHub](https://github.com/shinyorg/universalhubs) |
-| **Health** | Apple HealthKit and Android Health Connect behind one cross-platform .NET API. | [Docs](https://shinylib.net/health/) · [GitHub](https://github.com/shinyorg/health) |
-| **Music** | One .NET API for the device music library on iOS and Android — browse it, query it, play it, export it. | [Docs](https://shinylib.net/music/) · [GitHub](https://github.com/shinyorg/music) |
-| **OBD** | Vehicle diagnostics over OBD-II adapters, with a command-object pattern and pluggable transports. | [Docs](https://shinylib.net/obd/) · [GitHub](https://github.com/shinyorg/obd) |
-| **MAUI Platforms** | Community .NET MAUI backends for the platforms MAUI does not officially cover. | [GitHub](https://github.com/shinyorg/mauiplatforms) |
-| **Shiny Aspire** | Zero-friction .NET Aspire integrations that provision the infrastructure you would otherwise hand-roll. | [Docs](https://shinylib.net/aspire/orleans/) · [GitHub](https://github.com/shinyorg/aspire) |
+| **Push Extensions** | Server-side push dispatch for .NET. One provider-agnostic API over APNs, FCM, Web Push and WNS, with targeting, topics and Live Activities, verified under Native AOT. | [Docs](https://shinylib.net/extensions-push/) · [GitHub](https://github.com/shinyorg/pushextensions) |
+| **ASP.NET Extensions** | Single-package add-ons for ASP.NET Core: WebDAV, CalDAV/CardDAV, tus uploads, file sync, private NuGet and npm feeds, ACME TLS, webhooks, idempotency and tunnels. All trim and Native AOT clean. | [Docs](https://shinylib.net/aspnet/) · [GitHub](https://github.com/shinyorg/aspnet) |
+| **Firebase** | Firebase for .NET MAUI on first-party Shiny bindings: Cloud Messaging push and an offline-first Firestore document store. | [Docs](https://shinylib.net/client/push/firebase-ios/) · [GitHub](https://github.com/shinyorg/firebase) |
+| **Health** | Apple HealthKit and Android Health Connect behind one cross-platform .NET API. Read, write and observe. | [Docs](https://shinylib.net/health/) · [GitHub](https://github.com/shinyorg/health) |
+| **Music** | One .NET API for the device music library on iOS and Android. Browse it, query it, play it, export it, with lyrics, album art and audio route detection. | [Docs](https://shinylib.net/music/) · [GitHub](https://github.com/shinyorg/music) |
+| **OBD** | Vehicle diagnostics over OBD-II adapters (BLE, classic Bluetooth, Wi-Fi and serial), with a command-object pattern, adapter auto-detection and an emulator. | [Docs](https://shinylib.net/obd/) · [GitHub](https://github.com/shinyorg/obd) |
+| **Shiny Aspire** | .NET Aspire integrations for the infrastructure you'd otherwise hand-roll: Orleans ADO.NET providers, Gluetun VPN routing, and public tunnels for Aspire resources. | [Docs](https://shinylib.net/aspire/orleans/) · [GitHub](https://github.com/shinyorg/aspire) |
 
 ### Developer tooling
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| **Shiny AI Skills** | One plugin for Claude Code and GitHub Copilot CLI that teaches your coding agent every Shiny library — loaded only when the task needs it. | [GitHub](https://github.com/shinyorg/skills) |
+| **Shiny AI Skills** | One plugin for Claude Code and GitHub Copilot CLI that teaches your coding agent every Shiny library, loaded only when the task needs it. | [GitHub](https://github.com/shinyorg/skills) |
 | **Localization Generator** | Turns your .resx files into compile-time safe wrappers around IStringLocalizer. | [Docs](https://shinylib.net/localizegen/) · [GitHub](https://github.com/shinyorg/localizegen) |
-| **MSBuild Permissions** | Declare .NET MAUI permissions once in your csproj — MSBuild writes the Android manifest and iOS Info.plist entries for you. | [Docs](https://shinylib.net/permissions/) · [GitHub](https://github.com/shinyorg/msbuildpermissions) |
+| **MSBuild Permissions** | Declare .NET MAUI permissions once in your csproj. MSBuild writes the Android manifest and iOS Info.plist entries for you. | [Docs](https://shinylib.net/permissions/) · [GitHub](https://github.com/shinyorg/msbuildpermissions) |
 | **App Templates** | dotnet CLI and Visual Studio templates for scaffolding Shiny-powered mobile and server apps. | [GitHub](https://github.com/shinyorg/templates) |
 
 **Docs:** [shinylib.net](https://shinylib.net) · [Documentation repo](https://github.com/shinyorg/documentation)
 **NuGet Profiles:** [aritchie](https://nuget.org/profiles/aritchie) · [ShinyLib](https://nuget.org/profiles/ShinyLib)
 
-## 🎮 Sample Apps
+## 🎮 Apps & Samples
 
 | App | Description | Links |
 |-----|-------------|-------|
-| **Canada's Wonderland Ride Times** | Live ride wait times for Canada's Wonderland — Shiny Mediator paired with background jobs for real-time data. | [GitHub](https://github.com/shinyorg/wonderland) |
-| **Where Are You** | Background GPS tracking done right — continuous position updates streamed to a .NET Orleans backend. | [GitHub](https://github.com/GoneDotNet/whereareyou) |
-| **GitHub Mon** | A cross-platform desktop dashboard for your GitHub repos — live stars, forks, issues and PRs in the system tray. | [GitHub](https://github.com/aritchie/githubmon) |
+| **Commander** | A keyboard-first, dual-pane file manager in the spirit of Total Commander. .NET MAUI on Windows, native AppKit on macOS and GTK4 on Linux, dressed in Shiny Controls. | [Site](https://shinysoftware.github.io/Commander/) · [GitHub](https://github.com/ShinySoftware/Commander) |
+| **ShinyFileServe** | A self-hosted team file server. It runs as a tray app on macOS, Linux and Windows, or headless in Docker on a NAS, and serves a browser UI so nobody installs a client. | [Site](https://shinysoftware.github.io/ShinyFileServe/) · [GitHub](https://github.com/ShinySoftware/ShinyFileServe) |
+| **Notcho** | Turns the MacBook camera notch into a live panel. Built with .NET MAUI on the AppKit backend and Shiny Controls' NotchView. | [▶ Try it](https://shinysoftware.github.io/Notcho/) · [GitHub](https://github.com/ShinySoftware/Notcho) |
+| **GitHub Shine** | A MAUI Blazor Hybrid dashboard for your repos on GitHub, GitHub Enterprise and Gitea/Forgejo. Stars, issues, PRs and CI status in the system tray, plus bulk archive, clone and mirror. | [GitHub](https://github.com/aritchie/githubmon) |
+| **Canada's Wonderland** | A production-quality MAUI reference app: live ride wait times, Siri and Gemini integration, GPS parking, meal tracking and background notifications. | [GitHub](https://github.com/shinyorg/wonderland) |
+| **KML Recorder** | Record GPS tracks and export them as KML or GeoJSON, with CarPlay and Android Auto dashboards. | [Site](https://shinyorg.github.io/kmlrecorder/) · [GitHub](https://github.com/shinyorg/kmlrecorder) |
+| **AI Wings** | Companion sample for my MAUI UI July 2026 talk. A MAUI chat app on Microsoft.Extensions.AI and GitHub Copilot, using Shiny's device tool packs (contacts, GPS, health, music and more) as the model's hands. | [GitHub](https://github.com/aritchie/MauiUi2026) |
+| **Where Are You** | Background GPS tracking done right, with continuous position updates streamed to a .NET Orleans backend. | [GitHub](https://github.com/GoneDotNet/whereareyou) |
+| **Disney Droids** | Drive Droid Depot droids over Bluetooth LE from your phone, or chat with one on macOS while an AI drives, plays sounds and looks through your webcam. | [GitHub](https://github.com/GoneDotNet/disneybots) |
 | **Bluetooth Digital Scoreboard** | A BLE client and peripheral hosting sample that syncs scores between devices in real time. | [GitHub](https://github.com/aritchie/digitalscoreboard) |
-| **Disney Droids** | Drive Droid Depot droids over Bluetooth LE from your phone — or chat with one on macOS while an AI drives, plays sounds and looks through your webcam. | [GitHub](https://github.com/GoneDotNet/disneybots) |
-| **KML Recorder** | Record GPS tracks and export them as KML or GeoJSON, with CarPlay and Android Auto dashboards. | [GitHub](https://github.com/shinyorg/kmlrecorder) |
 | **Plex Suggest** | A recommendation engine for Plex libraries that scores unwatched content against your history. MAUI app and CLI. | [GitHub](https://github.com/aritchie/plexsuggest) |
 | **Beat The Bank** | A voice-powered trivia game built on speech-to-text, text-to-speech and Shiny Mediator. | [GitHub](https://github.com/aritchie/beatthebank) |
-| **TUNE Games** | A music guessing game that plays clips from your own library and challenges you to name the tune. | [GitHub](https://github.com/aritchie/tunegames) |
+| **TUNE Games** | A music trivia game that reads your device library, has AI pick songs for a category, and challenges you to name the tune. | [GitHub](https://github.com/aritchie/tunegames) |
 | **Heads Up Clone** | The party game rebuilt in .NET MAUI, with accelerometer-driven gestures and category card decks. | [GitHub](https://github.com/gonedotnet/headsup) |
-| **Mediator Sample** | End-to-end Shiny Mediator sample — request/response handlers, event publishing and middleware pipelines. | [GitHub](https://github.com/shinyorg/mediatorsample) |
+| **Mediator Sample** | End-to-end Shiny Mediator sample: request/response handlers, event publishing and middleware pipelines. | [GitHub](https://github.com/shinyorg/mediatorsample) |
 
 ## 🔗 Links
 
